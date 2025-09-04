@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "406731675265",
+    "firebase_url": "https://talkon-12552.firebaseio.com",
+    "project_id": "talkon-12552",
+    "storage_bucket": "talkon-12552.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406731675265:android:fcd5ac59c042a86f8c1f80",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406731675265-f6lpu0grliaisug0qlje5fmpamvib8cf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEDoK20lTkAaEAc9Z4dzFsI__P5Ef-zik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406731675265-f6lpu0grliaisug0qlje5fmpamvib8cf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "406731675265-7flraeravshgmh431n5ib5vh9afclc7d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.talkON"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
